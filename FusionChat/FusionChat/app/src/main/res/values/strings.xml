@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">Fusion Chat</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="screen1">Chat with friends</string>
+    <string name="screen2">Upload and see Status</string>
+    <string name="screen3">Chat with ChatBot (Aco)</string>
+    <string name="screen1desc">Welcome to the exciting world of "Chat With Friends"!
+        This app is designed to bring you and your friends closer together through seamless communication</string>
+    <string name="screen2desc">Step into a world of real-time connection and stay connected with friends by status updates.</string>
+    <string name="screen3desc">Aco is a intelligent ChatBot that can answer your most of questions </string>
+    <string name="startDesc">Create a long video or shorts and upload on youtube. Interact with your subscribers on youtube live.</string>
+    <string name="terms_and_conditions">
+    <![CDATA[
+        <b>Fusion Chat App - Terms and Conditions</b>\n\n
+        Last Updated: [Date]\n\n
+        1. <b>Acceptance of Terms</b>\n\n
+        By using the "Fusion Chat" app, you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, please do not use the app.\n\n
+        2. <b>Registration and User Accounts</b>\n\n
+        2.1. To use certain features of the app, you may be required to register and create a user account.\n\n
+        2.2. You are responsible for maintaining the confidentiality of your account information and are solely responsible for all activities that occur under your account.\n\n
+        3. <b>User Conduct</b>\n\n
+        3.1. You agree not to use the app for any unlawful or unauthorized purpose.\n\n
+        3.2. You may not post, transmit, or share any content that is offensive, defamatory, obscene, or violates the rights of others.\n\n
+        3.3. You may not engage in any form of harassment or abuse when using the app.\n\n
+        4. <b>Content Ownership</b>\n\n
+        4.1. The content you submit remains your intellectual property. However, by using the app, you grant "Fusion Chat" a worldwide, non-exclusive, royalty-free license to use, display, and reproduce your content for the purpose of operating the app.\n\n
+        5. <b>Privacy and Data Collection</b>\n\n
+        5.1. "Fusion Chat" may collect and store user data as described in our Privacy Policy.\n\n
+        6. <b>Termination</b>\n\n
+        6.1. "Fusion Chat" reserves the right to terminate your account for any reason, without notice.\n\n
+        6.2. You may terminate your account at any time.\n\n
+        7. <b>Limitation of Liability</b>\n\n
+        7.1. "Fusion Chat" is provided "as is" without warranties of any kind, either express or implied.\n\n
+        7.2. "Fusion Chat" shall not be liable for any direct, indirect, incidental, special, or consequential damages.\n\n
+        8. <b>Changes to Terms and Conditions</b>\n\n
+        8.1. "Fusion Chat" may modify these terms at any time. Notice of changes will be posted on the app.\n\n
+        9. <b>Governing Law</b>\n\n
+        9.1. These Terms and Conditions are governed by the laws of [Your Jurisdiction].\n\n
+        10. <b>Contact Information</b>\n\n
+        If you have any questions or concerns regarding these Terms and Conditions, please contact us at [Your Contact Information].\n\n
+    ]]>
+</string>
+
+    <string name="aks_message_send_failed">Message could not be sent. Your draft is saved here; try again.</string>
+    <string name="aks_chatbot_failed">Could not get a reply. Please try again.</string>
+    <string name="aks_media_send_failed">Photo could not be sent. Please select it again to retry.</string>
+    <string name="aks_camera_unavailable">No camera app is available.</string>
+    <string name="aks_notification_explanation">Enable notifications for new messages.</string>
+    <string name="aks_enable">Enable</string>
+    <string name="aks_message_update_failed">Could not update the message. Please try again.</string>
+    <string name="aks_community_update_failed">Could not update membership. Please try again.</string>
+    <string name="aks_join">Join</string>
+    <string name="aks_joined">Joined!</string>
+    <string name="aks_profile_save_failed">Could not save your profile. Please try again.</string>
+    <string name="aks_profile_saved">Profile saved.</string>
+    <string name="aks_load_failed">Could not load data. Check your connection and try again.</string>
+    <string name="aks_auth_number_invalid">Enter a valid phone number and select its country code.</string>
+    <string name="aks_auth_code_invalid">Incorrect verification code. Please check the OTP.</string>
+    <string name="aks_auth_code_expired">The verification code expired. Request a new code.</string>
+    <string name="aks_auth_rate_limited">Too many verification attempts or SMS quota reached. Please try later.</string>
+    <string name="aks_auth_network">Cannot connect. Check your internet connection and retry.</string>
+    <string name="aks_auth_configuration">Phone verification is unavailable because of the app authentication configuration. Please contact support.</string>
+    <string name="aks_auth_failed">Could not verify your number. Please try again.</string>
+    <string name="aks_account_load_failed">Signed in, but could not load your account. Check your connection and retry.</string>
+    <string name="aks_auth_code_incomplete">Enter all six digits of the verification code.</string>
+    <string name="aks_verifying_code">Verifying code...</string>
+    <string name="aks_loading_account">Code verified. Loading your account...</string>
+    <string name="aks_requesting_code">Requesting a new verification code...</string>
+    <string name="aks_code_ready">Code is ready. For a Firebase test number, enter the code saved in Firebase Console.</string>
+    <string name="aks_auth_request_timeout">Verification is taking too long. Check your connection and retry, or go back.</string>
+    <string name="aks_account_timeout">Your number is verified, but account details could not load in time. Check your connection and retry.</string>
+    <string name="aks_account_denied">Your number is verified, but profile access was denied. Please contact support.</string>
+    <string name="aks_otp_back">Back</string>
+    <string name="aks_complete_profile">Complete profile</string>
+    <string name="aks_profile_save_unconfirmed">Profile save has not been confirmed. Check your connection and retry. Your entered details are still here.</string>
+    <string name="aks_retry">Retry</string>
+    <string name="aks_data_loading">Loading data...</string>
+    <string name="aks_data_unavailable">Data could not be loaded. Check your connection or contact support if the service is unavailable.</string>
+    <string name="aks_data_denied">Access to this data was denied. Please contact support.</string>
+    <string name="aks_chats_empty">No users available yet.</string>
+    <string name="aks_status_empty">No status updates yet.</string>
+    <string name="aks_communities_empty">No communities yet.</string>
+    <string name="aks_ai_ready">Ready</string>
+    <string name="aks_ai_typing">Typing...</string>
+    <string name="aks_ai_connecting">Connecting...</string>
+    <string name="aks_ai_online">Online</string>
+    <string name="aks_ai_offline">Service unavailable</string>
+    <string name="aks_ai_unavailable">The chat service is unavailable. Your message is kept below so you can retry later.</string>
+    <string name="aks_photo_storage_unavailable">Photo storage is unavailable. Please contact support.</string>
+    <string name="aks_photo_denied">Photo upload was denied. Sign in again or contact support.</string>
+    <string name="aks_photo_quota">Photo storage quota or billing is unavailable. Please contact support.</string>
+    <string name="aks_photo_timeout">Photo upload timed out. Please try again.</string>
+    <string name="aks_photo_read_failed">Could not read that photo. Please select it again.</string>
+    <string name="aks_photo_uploading">Uploading photo...</string>
+    <string name="aks_photo_sending">Sending photo...</string>
+    <string name="aks_photo_send_unconfirmed">Photo upload finished, but sending is not confirmed. Check your connection.</string>
+    <string name="aks_share_download_url" translatable="false">https://drive.google.com/file/d/1OJPOTxRRy91yOq1Pk0lQndLx7sHq1kqt/view?usp=sharing</string>
+    <string name="aks_shared_file_name" translatable="false">Fusion-chat-v1-by-Arun-kumar-singh</string>
+    <string name="aks_share_message">Download %1$s: %2$s</string>
+    <string name="aks_share_title">Share Fusion Chat</string>
+</resources>
